@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "reparto"
+version = "0.1.0"
+description = "Distribuciones conjuntas a nivel desagregado (por ejemplo, manzana) desde microdato agregado y marginales publicados: IPF y redondeo controlado"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.24", "pandas>=2.0", "scipy>=1.11", "pyarrow>=12"]
+
+[project.scripts]
+reparto-distribuciones = "reparto.distribuciones:main"
+
+[project.optional-dependencies]
+gpu = ["cupy-cuda12x"]
+gurobi = ["gurobipy"]
+test = ["pytest"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
