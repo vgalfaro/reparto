@@ -242,13 +242,6 @@ Los tests generan datos sintéticos con ubicación conocida y verifican:
 - la corrida por grupos: retomar, errores por grupo y el mismo resultado que una corrida única;
 - los errores de especificación.
 
-## Privacidad
-
-Si los marginales de entrada son públicos, todo lo que calcula el paquete es post-procesamiento de datos públicos. Pero
-los marginales exactos por unidad chica permiten por sí solos ataques de reidentificación. Si quien corre el paquete es
-el instituto con datos internos, conviene agregar ruido (privacidad diferencial) a los marginales **antes** de
-desagregar: todo lo posterior hereda la garantía.
-
 ## Referencias
 
 - Beck, J. y Fiala, T. (1981). "Integer-making" theorems. *Discrete Applied Mathematics*, 3(1), 1–8.
